@@ -1,0 +1,18 @@
+{
+  "models": [
+    {
+      "title": "FreeLLMAPI",
+      "provider": "openai",
+      "model": "auto",
+      "apiBase": "http://localhost:3001/v1",
+      "apiKey": "freellmapi-2dd387f7f05d0c3c2fe5f78e604fe9ef25ac81bf44dcba52"
+    }
+  ],
+  "tabAutocompleteModel": {
+    "title": "FreeLLMAPI",
+    "provider": "openai",
+    "model": "auto",
+    "apiBase": "http://localhost:3001/v1",
+    "apiKey": "freellmapi-2dd387f7f05d0c3c2fe5f78e604fe9ef25ac81bf44dcba52"
+  }
+}
